@@ -17,7 +17,7 @@ I design systems, build AI agents and teach what I learn, in Spanish and English
 
 - **Architecture:** designing systems that are simple to run and safe to change.
 - **AI agents:** tool use, multi-agent protocols (A2A), and agent security: prompt injection, guardrails, least privilege.
-- **Cloud:** serverless containers, managed databases, and deploying agents to production.
+- **Cloud:** serverless containers and managed databases.
 
 ### 🌎 Community
 
