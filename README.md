@@ -19,4 +19,4 @@ Python · Google ADK · Gemini on Vertex AI · Model Armor · Cloud Run · Fires
 
 Sharing what I learn with developer communities, in Spanish and English: GDG, Women Who Code and local meetups.
 
-🌐 [isabelpalomar.com](https://isabelpalomar.com)
+🌐 [about.me/isabelpalomar](https://about.me/isabelpalomar)
