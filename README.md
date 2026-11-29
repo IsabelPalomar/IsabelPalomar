@@ -1,22 +1,26 @@
 ## Hi, I'm Isabel 👋
 
-I build **AI agents with Google's Agent Development Kit (ADK) and Gemini**, and I care about making them safe to put in front of real users.
-Construyo agentes de IA con Google ADK y Gemini, y comparto lo que aprendo en español.
+**Software Engineer · Architecture, AI agents & Cloud ☁️**
+GDG Cloud Mexico City organizer ✨ 🇲🇽
 
-### 🤖 What I'm building
+I design systems, build AI agents and teach what I learn, in Spanish and English.
+
+### 🤖 What I'm building now
 
 | Project | What it shows |
 |---|---|
-| **[currency-agent-adk](https://github.com/IsabelPalomar/currency-agent-adk)** | An ADK 2.x agent that converts currencies using **only official ECB reference rates**. It does the math in code, explains weekend and holiday gaps, and never invents a rate. |
-| **[buildwithgemini-currency-agent](https://github.com/IsabelPalomar/buildwithgemini-currency-agent)** | An FX intelligence agent deployed to **Vertex AI Agent Runtime**, with Firestore watchlists, rate alerts and a Cloud Run chat frontend talking to the agent over **A2A**. |
-| **hack-your-agent-adk** · _coming soon_ | A hands-on workshop in Spanish: hack a test financial agent with direct and **indirect prompt injection**, then defend it with **Model Armor**, tool-output screening and human approval. |
+| **[currency-agent-adk](https://github.com/IsabelPalomar/currency-agent-adk)** | A **Google ADK** agent with Gemini that converts currencies using **only official ECB reference rates**. It does the math in code, explains weekend and holiday gaps, and never invents a rate. |
+| **[buildwithgemini-currency-agent](https://github.com/IsabelPalomar/buildwithgemini-currency-agent)** | An FX intelligence agent deployed to **Vertex AI Agent Runtime**, with **Firestore** watchlists, rate alerts and a **Cloud Run** chat frontend that talks to the agent over the **A2A** protocol. |
+| **hack-your-agent-adk** · _coming soon_ | A hands-on workshop: hack a test financial agent with direct and **indirect prompt injection**, then defend it layer by layer, from input filters to tool-output screening and human approval. |
 
-### 🧰 Working with lately
+### 🧭 What I work on
 
-Python · Google ADK · Gemini on Vertex AI · Model Armor · Cloud Run · Firestore · A2A
+- **Architecture:** designing systems that are simple to run and safe to change.
+- **AI agents:** tool use, multi-agent protocols (A2A), and agent security: prompt injection, guardrails, least privilege.
+- **Cloud:** serverless containers, managed databases, and deploying agents to production.
 
 ### 🌎 Community
 
 Sharing what I learn with developer communities, in Spanish and English: GDG, Women Who Code and local meetups.
 
-🌐 [about.me/isabelpalomar](https://about.me/isabelpalomar)
+🌐 [about.me/isabelpalomar](https://about.me/isabelpalomar) · 📸 [@isabelpalomar.tech](https://www.instagram.com/isabelpalomar.tech)
