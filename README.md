@@ -23,4 +23,6 @@ I design systems, build AI agents and teach what I learn, in Spanish and English
 
 Sharing what I learn with developer communities, in Spanish and English: GDG, Women Who Code and local meetups.
 
+- 🥷 Taught **[Hackea tu propio agente de IA](https://github.com/IsabelPalomar/hack-your-agent-adk)**, a hands-on AI agent security workshop (December 2026).
+
 🌐 [about.me/isabelpalomar](https://about.me/isabelpalomar) · 🔗 [Linktree](https://linktr.ee/isabelpalomar) · ✍️ [Substack](https://isabelpalomar.substack.com) · 📸 [@isabelpalomar.tech](https://www.instagram.com/isabelpalomar.tech)
